@@ -7,6 +7,7 @@ import com.spikes2212.control.FeedForwardSettings;
 import com.spikes2212.control.PIDSettings;
 import com.spikes2212.util.UnifiedControlMode;
 import frc.robot.subsystems.arm.Joint;
+import frc.robot.subsystems.intake.IntakeConstants;
 
 import java.util.function.Supplier;
 
@@ -18,6 +19,7 @@ public class SetJointAngle extends MoveSmartMotorControllerGenericSubsystem {
                 new FeedForwardSettings(0, 0, 0, 0, FeedForwardController.ControlMode.ANGULAR_POSITION),
                 UnifiedControlMode.POSITION,
                 angle,
-                true);
+                IntakeConstants.UPDATE_PERIODICALLY
+        );
     }
 }
