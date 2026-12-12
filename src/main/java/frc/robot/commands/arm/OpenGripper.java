@@ -9,6 +9,7 @@ public class OpenGripper extends Command {
     private final Gripper gripper;
 
     public OpenGripper(Gripper gripper) {
+        addRequirements(gripper);
         this.gripper = gripper;
     }
 

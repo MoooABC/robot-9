@@ -9,6 +9,7 @@ public class SpinIntakeRoller extends Command {
     private IntakeRoller intakeRoller;
 
     public SpinIntakeRoller(IntakeRoller roller) {
+        addRequirements(roller);
         this.intakeRoller = roller;
     }
 
