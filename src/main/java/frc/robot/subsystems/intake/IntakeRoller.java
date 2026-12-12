@@ -1,14 +1,14 @@
 package frc.robot.subsystems.intake;
 
+import com.spikes2212.command.genericsubsystem.MotoredGenericSubsystem;
 import com.spikes2212.util.smartmotorcontrollers.SmartMotorController;
 import com.spikes2212.util.smartmotorcontrollers.TalonFXWrapper;
 import edu.wpi.first.wpilibj2.command.SubsystemBase;
 import frc.robot.RobotMap;
 
-public class IntakeRoller extends SubsystemBase {
+public class IntakeRoller extends MotoredGenericSubsystem {
 
     private final SmartMotorController motor;
-    private final double speed;
 
     private static IntakeRoller instance;
 
@@ -21,15 +21,11 @@ public class IntakeRoller extends SubsystemBase {
     }
 
     private IntakeRoller(double speed, SmartMotorController motor) {
-        this.speed = speed;
+        super("intake roller", motor);
         this.motor = motor;
     }
 
-    public void spin() {
-        motor.set(speed);
-    }
-
-    public void stop() {
-        motor.stopMotor();
+    public void set(double speed) {
+        super.apply(speed);
     }
 }

@@ -6,7 +6,7 @@ import frc.robot.subsystems.arm.Gripper;
 
 public class CloseGripper extends Command {
 
-    private Gripper gripper;
+    private final Gripper gripper;
 
     public CloseGripper(Gripper gripper) {
         this.gripper = gripper;
