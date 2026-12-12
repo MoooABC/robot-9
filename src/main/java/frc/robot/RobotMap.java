@@ -15,7 +15,7 @@ public class RobotMap {
     }
 
     public interface DIO {
-
+        int THROUGH_BORE_ID = -1;
     }
 
     public interface PWM {
