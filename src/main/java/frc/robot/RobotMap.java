@@ -11,7 +11,7 @@ public class RobotMap {
         int JOINT_ID = -1;
         int JOINT_CAN_CODER_ID = -1;
 
-        int GRIPER_ID = -1;
+        int GRIPPER_ID = -1;
     }
 
     public interface DIO {

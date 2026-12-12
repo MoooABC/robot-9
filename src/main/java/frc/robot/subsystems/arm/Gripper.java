@@ -5,24 +5,24 @@ import com.spikes2212.util.smartmotorcontrollers.TalonFXWrapper;
 import edu.wpi.first.wpilibj2.command.SubsystemBase;
 import frc.robot.RobotMap;
 
-public class Griper extends SubsystemBase {
+public class Gripper extends SubsystemBase {
     private final TalonFXWrapper motor;
 
-    private static Griper instance;
+    private static Gripper instance;
 
-    public static Griper getInstance() {
-        if (Griper.instance == null) {
-            Griper.instance = new Griper(new TalonFXWrapper(RobotMap.CAN.GRIPER_ID));
+    public static Gripper getInstance() {
+        if (Gripper.instance == null) {
+            Gripper.instance = new Gripper(new TalonFXWrapper(RobotMap.CAN.GRIPPER_ID));
         }
-        return Griper.instance;
+        return Gripper.instance;
     }
 
-    private Griper(TalonFXWrapper motor) {
+    private Gripper(TalonFXWrapper motor) {
         this.motor = motor;
 
-        motor.setInverted(ArmConstants.IS_GRIPER_MOTOR_INVERTED);
+        motor.setInverted(ArmConstants.IS_GRIPPER_MOTOR_INVERTED);
         motor.getConfigurator().apply(new CurrentLimitsConfigs()
-                .withStatorCurrentLimit(ArmConstants.GRIPER_CURRENT_LIMIT)
+                .withStatorCurrentLimit(ArmConstants.GRIPPER_CURRENT_LIMIT)
                 .withStatorCurrentLimitEnable(true)
         );
     }
