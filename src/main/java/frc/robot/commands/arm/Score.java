@@ -7,7 +7,7 @@ import frc.robot.subsystems.arm.Joint;
 
 public class Score extends SequentialCommandGroup {
 
-    public Score(Joint joint, Gripper gripper, Levels level) {
+    public Score(Levels level) {
         super(new SetJointAngle(Joint.getInstance(), level::getAngle),
                 new OpenGripper(Gripper.getInstance())
         );
