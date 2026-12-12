@@ -12,7 +12,7 @@ public class IntakeRoller extends MotoredGenericSubsystem {
 
     private static IntakeRoller instance;
 
-    public IntakeRoller getInstance() {
+    public static IntakeRoller getInstance() {
         if (IntakeRoller.instance == null) {
             IntakeRoller.instance = new IntakeRoller(1.0, new TalonFXWrapper(RobotMap.CAN.INTAKE_ROLLER_MOTOR_ID));
         }
